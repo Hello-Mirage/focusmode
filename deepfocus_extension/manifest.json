@@ -1,0 +1,53 @@
+{
+  "manifest_version": 3,
+  "name": "DeepFocus",
+  "version": "1.0.0",
+  "description": "Blocks distracting websites during your Deep Focus Sessions",
+  "key": "MIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEAr5ZQ+yJqb4VMtSl43lUjzev9EULbWwMGWKnnxchhVz4P/eaRJVGhhNXuo1039W2AssAayLbEQABHWbQXeKsI5lE3CH0xt1x6jGNdFHfvL0rEKigiR14s+jF9K2a6iAOS6cSbdOJFAHTr8NuWXokOmFJJjHdZccj7Wad38PDgZqxkKK+kSbbIhjfnF78+Vzapab6j+jrxLJX52ttkV8TblSb2ANTP3ofdO7ihgpP8g/lNswaJzdZXjOVq8hd1XyrKgyI24LZPf18PZsOIP4k1nlhWBU2fKv3hhNLBQyplReYwQwuIw+/yWJdvHFlKadVlW5xyxpPPgU51MXd9UUp5CwIDAQAB",
+  "icons": {
+    "16": "icons/icon16.png",
+    "48": "icons/icon48.png",
+    "128": "icons/icon128.png"
+  },
+  "background": {
+    "service_worker": "background.js"
+  },
+  "action": {
+    "default_popup": "popup.html",
+    "default_icon": {
+      "16": "icons/icon16.png",
+      "48": "icons/icon48.png"
+    }
+  },
+  "permissions": [
+    "declarativeNetRequest",
+    "declarativeNetRequestWithHostAccess",
+    "webNavigation",
+    "tabs",
+    "storage",
+    "alarms"
+  ],
+  "host_permissions": [
+    "http://127.0.0.1:27463/*",
+    "<all_urls>"
+  ],
+  "declarative_net_request": {
+    "rule_resources": [
+      {
+        "id": "ruleset_1",
+        "enabled": true,
+        "path": "rules.json"
+      }
+    ]
+  },
+  "web_accessible_resources": [
+    {
+      "resources": [
+        "blocked.html"
+      ],
+      "matches": [
+        "<all_urls>"
+      ]
+    }
+  ]
+}

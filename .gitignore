@@ -1,0 +1,36 @@
+# DeepFocus — Root .gitignore
+
+# Rust Daemon Ignores
+deepfocus_daemon/target/
+deepfocus_daemon/Cargo.lock
+deepfocus_daemon/**/*.bk
+
+# Flutter Desktop Ignores
+deepfocus_flutter/.dart_tool/
+deepfocus_flutter/build/
+deepfocus_flutter/.flutter-plugins
+deepfocus_flutter/.flutter-plugins-dependencies
+deepfocus_flutter/.metadata
+deepfocus_flutter/pubspec.lock
+deepfocus_flutter/**/*.lock
+deepfocus_flutter/windows/flutter/ephemeral/
+
+# Bundled Installers and Temp folders
+deepfocus_bundle/
+deepfocus_installer.exe
+deepfocus_installer.zip
+
+# IDE Cache Directories
+.idea/
+.vscode/
+*.iml
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.swp
+
+# OS Metadata
+Thumbs.db
+Desktop.ini
+.DS_Store
